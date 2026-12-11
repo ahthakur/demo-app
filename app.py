@@ -13,4 +13,4 @@ def ping():
 def user():
     db = sqlite3.connect("app.db")
     name = request.args.get("name")
-    return str(db.execute("SELECT * FROM users WHERE name = ?", ((name,)).fetchall())
+    return str(db.execute("SELECT * FROM users WHERE name = ?", (name,)).fetchall())
